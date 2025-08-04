@@ -1,0 +1,30 @@
+server:
+    port: 9191
+
+# Primary DB
+spring:
+    primary:
+        datasource:
+            url: jdbc:postgresql://localhost:5433/SpringDemo
+            username: gufran
+            password: gufran
+            driver-class-name: org.postgresql.Driver
+
+    # Secondary DB
+    secondary:
+        datasource:
+            url: jdbc:postgresql://localhost:5433/SpringDemo1
+            username: gufran
+            password: gufran
+            driver-class-name: org.postgresql.Driver
+    security:
+        user:
+            name: gufran
+            password: gufran
+# jwt
+SECRET_KEY: f2dde1f78ad93716a7c54b2556fd85126c0b90e0a08b74070e1b872f8405d9f0
+EXPIRATION_TIME: 3600000
+
+
+
+
