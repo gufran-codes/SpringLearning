@@ -23,7 +23,7 @@ public class EmployeeServiceImpl implements EmployeeService {
         Employee employee = new Employee();
         employee.setName(dto.getName());
         employee.setEmail(dto.getEmail());
-        employee.setDepartmentId(dto.getDepartmentId()); // ✅ Fixed
+        employee.setDepartmentId(dto.getDepartmentId());
 
         Employee saved = employeeRepository.save(employee);
         return mapToDTO(saved);

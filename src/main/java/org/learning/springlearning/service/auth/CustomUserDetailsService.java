@@ -1,6 +1,5 @@
 package org.learning.springlearning.service.auth;
 
-
 import org.learning.springlearning.model.auth.Role;
 import org.learning.springlearning.model.auth.User;
 import org.learning.springlearning.repository.auth.UserRepository;

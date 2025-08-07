@@ -30,10 +30,10 @@ public class AuthController {
             Authentication auth = authenticationManager.authenticate(
                     new UsernamePasswordAuthenticationToken(authRequest.getUsername(), authRequest.getPassword())
             );
-
             //  generating the token
-            UserDetails user = userDetailsService.loadUserByUsername(authRequest.getUsername());
-            String token = jwtUtil.generateToken(user.getUsername());
+            UserDetails userDetails = userDetailsService.loadUserByUsername(authRequest.getUsername());
+            String token = jwtUtil.generateToken(userDetails);
+
 
             return ResponseEntity.ok(new AuthResponse(token));
 

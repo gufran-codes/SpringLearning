@@ -1,15 +1,18 @@
 package org.learning.springlearning.model.auth;
-import java.util.Set;
+
 import jakarta.persistence.*;
 import lombok.*;
 
+import java.util.Set;
 
-@Entity
-@Table(name = "users")
-@Data
+@Getter
+@Setter
 @NoArgsConstructor
 @AllArgsConstructor
+@Entity
+@Table(name = "users")
 public class User {
+
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -24,7 +27,4 @@ public class User {
             inverseJoinColumns = @JoinColumn(name = "role_id")
     )
     private Set<Role> roles;
-
-    }
-
-
+}
